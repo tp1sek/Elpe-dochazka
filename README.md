@@ -1,6 +1,6 @@
 # Elpe docházka
 
-Klikací prototyp docházkového systému ELPE. Jména, funkce a oddělení jsou převzaté z veřejné stránky elpe.cz/kontakty. Časy, zakázky a nepřítomnosti jsou vymyšlené, změny zmizí po obnovení stránky.
+Klikací prototyp docházkového systému ELPE. Jména, funkce a oddělení jsou převzaté z veřejné stránky elpe.cz/kontakty (bez vedení). Časy, zakázky a nepřítomnosti jsou vymyšlené, změny zmizí po obnovení stránky.
 
 - `index.html` – kostra stránky
 - `app.css` – vzhled
