@@ -56,7 +56,7 @@ main{padding:24px 30px 50px;max-width:1400px}.page{display:grid;gap:20px}
 .dnes{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
 .axis,.p{display:grid;grid-template-columns:160px 104px minmax(0,1fr);gap:12px;align-items:center}
 .axis{font-size:13px;color:var(--mut);position:sticky;top:0;background:#fff;padding:10px 0;z-index:2}.axis div:last-child{display:flex;justify-content:space-between}
-.dep{margin-top:16px;padding:0 0 7px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between}
+.sec{margin-top:30px}.sec+.dep{margin-top:8px}.dep small{display:block;font-size:13px;max-width:60ch}.dep{gap:12px;margin-top:16px;padding:0 0 7px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between}
 .p{min-height:38px;border-bottom:1px solid var(--line)}.p>button{border:0;background:none;text-align:left;padding:7px 0;cursor:pointer}.p>button:hover{color:var(--redd)}
 .tl{position:relative;height:20px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0/calc(100%/6) 100%;border-right:1px solid var(--line)}
 .tl b{position:absolute;top:5px;bottom:5px;background:var(--c);border-radius:5px}.tl u{position:absolute;top:-10px;bottom:-9px;width:1px;background:var(--red)}
